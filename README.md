@@ -15,7 +15,7 @@
 
 ### 🔭 I’m currently working on  
 **Panthers Market — Swift-based student marketplace app**  
-https://github.com/eilyntudares  
+https://github.com/jcasa28/PanthersMarketplace
 
 ### 🤝 I’m looking to collaborate on  
 **Full-stack apps, iOS apps, and AI-powered tools**  
